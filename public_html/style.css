@@ -1,52 +1,112 @@
-/* General body styling */
-body {
-    font-family: Arial, sans-serif;
+* {
     margin: 0;
     padding: 0;
-    text-align: center;
-    background-color: #f9f9f9;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: #333;
+    color: white;
+    padding: 15px 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Home */
+.home {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background: #f4f4f4;
+}
+
+.home img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+#hiddenContent {
+    display: none;
+}
+
+/* Smooth appearance */
+.show {
+    display: block;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Style the button */
+#welcomeBtn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Sections */
+section {
+    padding: 40px;
+}
+
+h2 {
+    margin-bottom: 20px;
     color: #333;
 }
 
-/* Header styling */
-header {
-    background-color: #4CAF50;
-    color: white;
-    padding: 20px 0;
-}
-
-/* Profile section */
-.profile {
-    margin: 30px 0;
-}
-
-.profile-pic {
-    width: 200px;      /* change size as needed */
-    height: auto;      /* keeps proportions */
-    border-radius: 50%; /* makes it circular */
-    border: 3px solid #4CAF50;
-}
-
-/* Projects section */
-.projects {
-    background-color: #e8f5e9;
-    padding: 20px;
-}
-
-.projects ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-.projects li {
-    margin: 10px 0;
+/* Projects */
+.project {
+    background:#eee;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
 }
 
 /* Footer */
 footer {
-    background-color: #4CAF50;
+    text-align: center;
+    padding: 10px;
+    background: #333;
     color: white;
-    padding: 10px 0;
-    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
 }
 

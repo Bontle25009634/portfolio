@@ -1,60 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">  
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Makofane Confirmation Bontle | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-
-<header>
-    <h1>Makofane Confirmation Bontle</h1>
-    <p>Aspiring Software Developer</p>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
-
-<section id="home">
-    <h2>Welcome 👋</h2>
-    <p>Hello! I am Makofane Confirmation Bontle, a 20-year-old Computer sciences student passionate about technology.</p>
-    <img src="yourphoto.jpg.jpg">
-</section>
-
-<section id="about">
-    <h2>About Me</h2>
-    <p>I am currently studying Computer Sciences and developing my skills in programming and web development.</p>
-
-    <h3>Skills</h3>
+<!-- Navigation -->
+<nav>
+    <h1>Bontle</h1>
     <ul>
-        <li>HTML & CSS</li>
-        <li>C++ programming</li>
-        <li>Java programming</li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
     </ul>
+</nav>
 
-    <h3>Career Goals</h3>
-    <p>My goal is to become a skilled software developer and build impactful systems that solve real world problems.</p>
+<!-- Home Section -->
+<section id="home" class="home">
+    <div class="home-text">
+        <h2>Hello, I'm</h2>
+        <h1>Makofane Confirmation Bontle</h1>
+        <p>Aspiring Web Developer | Student at University of Venda</p>
+    </div>
+    <img src="yourphoto.jpg.jpg" width="200">
 </section>
 
-<section id="projects">
-    <h2>Projects</h2>
+<button onclick="showMessage()">Welcome</button>
 
-    <h3>Student Management System</h3>
-    <p>Manages student data.</p>
+<div id="hiddenContent" style="display:none; margin-top:10px;">
+    <h2>welcome to my portfolio!</h2><!-- comment -->
+    <p>This is hidden content that now appears.</p>
+</div>
+    <section>
+        <h2>About Me</h2>
+        <p>      I am Makofane Confirmation Bontle, a 20-year-old student at the University of Venda.
+            I am passionate about web development and learning new technologies.
+        </p>
+    </section>
+    
+  <!-- SKILLS -->
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript (basic)</li>
+            <li>C++</li>
+            <li>Database Design (SQL)</li>
+        </ul>
+    </section>
+  
+    <section>
+        <h2>Projects</h2>
+        <p>  <h3>Calculator App</h3>
+        <p>A calculator built using C++ to perform basic operations.</p>
 
-    <h3>Supermarket Management System</h3>
-    <p>Manages products and sales.</p>
-</section>
+        <h3>Portfolio Website</h3>
+        <p>This website built using HTML, CSS, and JavaScript.</p>
+    </section>
+   
+    <section>
+        <p>    <h2>Contact</h2>
+        <p>Email: 25009634@mvula.univen.ac.za</p>
+        <p>GitHub: https://github.com/makofane-bontle-822a3238b</p>
+    </section>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Email: 25009634@mvula.univen.ac.za</p>
-    <p>GitHub: https://github.com/Bontle25009634</p>
-</section>
+
+
+<!-- ✅ 3. JAVASCRIPT (VERY BOTTOM) -->
+<script>
+function welcomeMessage(){
+    
+    document.getElementById("message").innerHTML = "Welcome to my portfolio!";
+}
+</script>
 
 </body>
 </html>
